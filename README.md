@@ -1,34 +1,34 @@
 # DonChicho
 
-Aplicación móvil de tarjeta de lealtad para cafetería, publicada en Google Play Store.
+Mobile loyalty card application for a coffee shop, available on Google Play Store.
 
-## Descripción
+## Description
 
-DonChicho es una aplicación móvil desarrollada con Flutter que permite a los clientes de la cafetería acumular puntos mediante el escaneo de códigos QR en cada compra y canjearlos por recompensas. La aplicación cuenta con tres roles de usuario: cliente, colaborador y administrador, cada uno con funcionalidades específicas.
+DonChicho allows coffee shop customers to accumulate points by scanning QR codes at each purchase and redeem them for rewards. The application supports three user roles: customer, collaborator, and administrator, each with specific functionalities.
 
-## Características principales
+## Features
 
-- Sistema de puntos mediante escaneo de código QR generado por el colaborador
-- Canje de puntos por recompensas de la cafetería
-- Publicaciones y galería de fotos administradas por la cafetería
-- Localización de sucursales mediante Google Maps
-- Sistema de notificaciones push
-- Gestión de perfiles de usuario
-- Panel de administración para gestión de recompensas y usuarios
+- Point accumulation system via QR code scanning
+- Rewards redemption system
+- Coffee shop posts and photo gallery
+- Branch locator using Google Maps
+- Push notification system
+- User profile management
+- Admin panel for rewards and user management
 
-## Tecnologías utilizadas
+## Tech Stack
 
-| Tecnología | Uso |
+| Technology | Usage |
 |---|---|
-| Flutter / Dart | Desarrollo de la aplicación móvil |
-| Firebase Auth | Autenticación de usuarios |
-| Firestore | Base de datos en tiempo real |
-| Firebase Storage | Almacenamiento de imágenes |
-| Firebase Functions | Lógica del servidor |
-| Google Maps API | Localización de sucursales |
-| Google Cloud | Infraestructura y despliegue |
+| Flutter / Dart | Mobile application development |
+| Firebase Auth | User authentication |
+| Firestore | Real-time database |
+| Firebase Storage | Image and media storage |
+| Firebase Functions | Server-side logic |
+| Google Maps API | Branch location |
+| Google Cloud | Infrastructure and deployment |
 
-## Capturas de pantalla
+## Screenshots
 
 <p float="left">
   <img src="screenshots/Promo1.png" width="250"/>
@@ -36,11 +36,11 @@ DonChicho es una aplicación móvil desarrollada con Flutter que permite a los c
   <img src="screenshots/Promo3.png" width="250"/>
 </p>
 
-## Disponible en
+## Available on
 
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.donchicho.app_chicho)
 
-## Autor
+## Author
 
 Abraham Noel López García  
 [LinkedIn](https://www.linkedin.com/in/abraham-lopez-garcia) · [GitHub](https://github.com/Abraham-Lopez-Garcia)
