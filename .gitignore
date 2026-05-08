@@ -1,0 +1,53 @@
+# Flutter
+.dart_tool/
+.packages
+pubspec.lock
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+/android/local.properties
+.gradle/
+.idea/
+*.iml
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/Flutter.framework
+/ios/Runner.xcworkspace
+/ios/Runner/AppDelegate.swift
+
+# VS Code
+.vscode/
+
+# Misc
+.DS_Store
+
+# Windows / Linux / Mac temp files
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+
+# Flutter Generated
+.flutter-versions
+.macos/
+linux/
+web/
+windows/
+
+# Dart test coverage
+coverage/
+
+# Logs
+*.log
+# Firebase config files (sensitive)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+
+# Ignorar variables privadas
+.env

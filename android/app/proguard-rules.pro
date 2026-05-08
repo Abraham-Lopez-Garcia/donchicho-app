@@ -1,0 +1,3 @@
+-keep class com.donchicho.app_chicho.** { *; }
+-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
